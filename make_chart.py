@@ -19,8 +19,8 @@ for k in FINAL:
     data.append((SHORT[k], int(float(p['perm_total_hc'])), int(float(p['perm_scientific_hc'])),
                  int(h['n_core_permanent']), p['perm_status'].startswith('IFG')))
 data.sort(key=lambda d: -d[1])
-xmax = max(d[1] for d in data); scale = 10.5 / xmax
-rowh = 1.3; bh = 0.34
+xmax = max(d[1] for d in data); scale = 10.0 / xmax
+rowh = 1.02; bh = 0.27
 def num(n): return f'{n:,}'.replace(',', '\\,')
 L = []
 for i, (name, tot, sci, core, ifg) in enumerate(data):
@@ -33,7 +33,7 @@ for i, (name, tot, sci, core, ifg) in enumerate(data):
 ymin = -len(data) * rowh
 T = sum(d[1] for d in data); S = sum(d[2] for d in data); C = sum(d[3] for d in data)
 tex = r"""\documentclass[a4paper]{article}
-\usepackage[margin=1.1cm]{geometry}
+\usepackage[margin=0.9cm]{geometry}
 \usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
 \usepackage{tikz}
 \pagestyle{empty}
@@ -43,7 +43,7 @@ tex = r"""\documentclass[a4paper]{article}
 \begin{document}
 \begin{center}
 {\LARGE\bfseries Wer h\"alt die Pflichtvorlesungen?}\\[3pt]
-{\small 16 \"offentliche Universit\"aten, K\"opfe 31.\,12.\,2025 bzw. Studienjahre 2025/26--2026/27}\\[4pt]
+{\small 20 \"offentliche Universit\"aten, K\"opfe 31.\,12.\,2025 bzw. Studienjahre 2025/26--2026/27}\\[4pt]
 {\small
 \tikz\fill[barall] (0,0) rectangle (0.35,0.2); unbefristet besch\"aftigt, alle\quad
 \tikz\fill[barsci] (0,0) rectangle (0.35,0.2); davon wissenschaftlich/k\"unstlerisch\quad
