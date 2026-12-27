@@ -4,7 +4,7 @@ staff, permanent staff who are sole teacher in charge of >=1 core BSc/MSc course
 ../staff_headcounts/permanent_staff.csv."""
 import csv, os, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
-FINAL = "unigraz uibk meduniwien medunigraz i-med plus tuwien tugraz aau wu boku dieangewandte unileoben kunstuni-linz vetmed akbild donau-uni mdw kug".split()
+FINAL = "unigraz uibk jku meduniwien medunigraz i-med plus tuwien tugraz aau wu boku dieangewandte unileoben kunstuni-linz vetmed akbild donau-uni mdw kug".split()
 SHORT = {'univie': 'Uni Wien', 'unigraz': 'Uni Graz', 'uibk': 'Uni Innsbruck', 'meduniwien': 'MedUni Wien',
          'medunigraz': 'MedUni Graz', 'i-med': 'MedUni Innsbruck', 'plus': 'Uni Salzburg', 'tuwien': 'TU Wien',
          'tugraz': 'TU Graz', 'unileoben': 'Montanuni Leoben', 'boku': 'BOKU Wien', 'vetmed': 'Vetmeduni Wien',

@@ -39,14 +39,14 @@ course directories every university publishes under § 76 Abs. 1 UG.
 
 | | heads |
 |---|---:|
-| permanently employed, all staff groups (general staff share estimated) | 20 210 |
-| of which scientific/artistic staff (IFG replies; five universities estimated) | 7 654 |
-| of which sole teacher in charge of ≥ 1 core Bachelor/Master course | 2 967 |
+| permanently employed, all staff groups (general staff share estimated) | 21 564 |
+| of which scientific/artistic staff (IFG replies; five universities estimated) | 8 076 |
+| of which sole teacher in charge of ≥ 1 core Bachelor/Master course | 3 327 |
 
 Per university in `headline.csv` and `chart.pdf`. Uni Wien and Mozarteum Salzburg are not yet final (partial rows in
 `headline.csv`). The three medical universities contribute almost nothing because the headline counts only Bachelor/Master
 programmes (the Diplomstudium Humanmedizin is excluded) and their block teaching lists many lecturers per course.
-Without them: 17 universities, 5 390 permanent scientific staff, 2 948 sole core teachers (55 %).
+Without them: 17 universities, 5 812 permanent scientific staff, 3 308 sole core teachers (57 %).
 
 ## How to read the numbers
 
