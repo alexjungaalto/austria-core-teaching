@@ -15,9 +15,9 @@ wu,Wirtschaftsuniversität Wien,done,905,270,982,204,167,22.5 %,75.6 %,597,non_a
 jku,Johannes Kepler Universität Linz,done,1354,422,975,360,293,26.6 %,85.3 %,280,non_academic_or_unknown 280; univ_ass 167; professor 155; external 133; assoc_prof 105; senior_staff 100; assist_prof_tt 23; clinical 12
 aau,Universität Klagenfurt,done,596,202,774,221,198,37.1 %,109.4 %,402,non_academic_or_unknown 402; professor 91; univ_ass 83; senior_staff 66; assoc_prof 64; external 52; assist_prof_tt 16
 dieangewandte,Universität für angewandte Kunst Wien,done,601,,287,128,28,21.3 %,,15,external 126; senior_staff 100; professor 26; univ_ass 17; non_academic_or_unknown 15; assoc_prof 2; assist_prof_tt 1
-mdw,Universität für Musik und darstellende Kunst Wien,done,943,,406,83,67,8.8 %,,297,non_academic_or_unknown 297; professor 67; assoc_prof 14; external 12; assist_prof_tt 7; univ_ass 7; senior_staff 2
-moz,Universität Mozarteum Salzburg,partial (crawl incomplete),450,293,421,203,198,45.1 %,69.3 %,143,non_academic_or_unknown 143; professor 97; senior_staff 96; external 71; assoc_prof 10; univ_ass 2; assist_prof_tt 2
-kug,Universität für Musik und darstellende Kunst Graz,done,494,310,459,134,133,27.1 %,43.2 %,308,non_academic_or_unknown 308; professor 120; external 15; assoc_prof 12; senior_staff 2; assist_prof_tt 2
+mdw,Universität für Musik und darstellende Kunst Wien,done,943,,427,89,72,9.4 %,,310,non_academic_or_unknown 310; professor 71; assoc_prof 16; external 12; univ_ass 9; assist_prof_tt 7; senior_staff 2
+moz,Universität Mozarteum Salzburg,done,450,293,421,203,198,45.1 %,69.3 %,143,non_academic_or_unknown 143; professor 97; senior_staff 96; external 71; assoc_prof 10; univ_ass 2; assist_prof_tt 2
+kug,Universität für Musik und darstellende Kunst Graz,done,494,310,465,134,133,27.1 %,43.2 %,314,non_academic_or_unknown 314; professor 120; external 15; assoc_prof 12; senior_staff 2; assist_prof_tt 2
 kunstuni-linz,Universität für künstlerische und industrielle Gestaltung Linz,done,200,67,311,67,31,33.5 %,100.0 %,110,external 111; non_academic_or_unknown 110; senior_staff 34; professor 31; univ_ass 21; assist_prof_tt 2; assoc_prof 2
 akbild,Akademie der bildenden Künste Wien,done,319,,49,25,7,7.8 %,,24,non_academic_or_unknown 24; professor 24; assoc_prof 1
 donau-uni,Universität für Weiterbildung Krems,done,524,215,0,0,0,0.0 %,0.0 %,0,

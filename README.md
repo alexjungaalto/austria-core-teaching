@@ -35,15 +35,16 @@ course directories every university publishes under § 76 Abs. 1 UG.
   and persons without a visible title are not counted.
 - **Terms**: 2025W, 2026S and 2026W; a person counts if sole in charge in any of them.
 
-## Results (21 universities with complete counts, 27 December 2026)
+## Results (all 22 universities, 27 December 2026)
 
 | | heads |
 |---|---:|
 | permanently employed  all staff groups (general staff share estimated) | 24 680 |
-| of which scientific/artistic staff (IFG replies; five universities estimated) | 9 240 |
-| of which sole teacher in charge of ≥ 1 core Bachelor/Master course | 3 874 |
+| of which scientific/artistic staff (IFG replies; six universities estimated) | 9 533 |
+| of which sole teacher in charge of ≥ 1 core Bachelor/Master course | 4 083 |
 
-Per university in `headline.csv` and `chart.pdf`. Mozarteum Salzburg is not yet final (partial row in `headline.csv`); Uni Wien covers 2026S and 2026W only. The three medical universities contribute almost nothing because the headline counts only Bachelor/Master
+Per university in `headline.csv` and `chart.pdf`. Uni Wien covers 2026S and 2026W only; at the Mozarteum about 7 % of
+course records could not be fetched (server timeouts), none of them single-lecturer courses. The three medical universities contribute almost nothing because the headline counts only Bachelor/Master
 programmes (the Diplomstudium Humanmedizin is excluded) and their block teaching lists many lecturers per course.
 Without them: 18 universities  7 581 permanent scientific staff  3 855 sole core teachers (51 %).
 

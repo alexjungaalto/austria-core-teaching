@@ -24,7 +24,7 @@ permanent-staff denominators.
 
 Four universities (Universität Wien, Universität Innsbruck, Medizinische Universität Graz, Universität Mozarteum
 Salzburg) had completed their crawls but not their final evaluation at the time of writing; their sources are listed,
-their coverage is marked **pending** (Mozarteum Salzburg as of 27.12.2026).
+all 22 are complete as of 27.12.2026 (Uni Wien: 2026S and 2026W only).
 
 ## Shared CAMPUSonline 3 patterns (used by 15 universities)
 
@@ -445,7 +445,7 @@ JavaScript challenge for scripts and were not usable anywhere.
   incl. Lehramt/Diplom 105) is a clear **lower bound**: permanent non-professorial teachers are invisible in the public
   sources (310 of 427 sole teachers show degrees only), 1 642 LVs lack curriculum positions, mixed seminar types excluded.
 
-## 18. Universität Mozarteum Salzburg (`moz`) — **pending**
+## 18. Universität Mozarteum Salzburg (`moz`)
 
 - **System / base URL:** MOZonline (CO 3), `https://mozonline.moz.ac.at/mozonline/` (not online.moz.ac.at).
 - **Curricula and compulsory flag:** `wbStpPortfolio.wbStpList` (study-year ids 1827 = 2025/26, 1847 = 2026/27); legacy
@@ -459,7 +459,8 @@ JavaScript challenge for scripts and were not usable anywhere.
   sitemap) whose `dynamic-search:short-description` meta tag carries the function (Univ.-Prof. für …, Senior Lecturer,
   Senior Artist, Vertragslehrer:in, Lektor:in, Universitätsassistent:in).
 - **Coverage and caveats:** three terms of courses downloaded and curriculum positions fetched per LV; final evaluation
-  **pending**.
+  Final count 27.12.2026: N_core = 203 (compulsory-only 198); all single-lecturer courses fetched, about 7 % of multi-lecturer
+  course records timed out server-side (they cannot change the headline). Lower bound: 83 sole lecturers without resolvable title.
 
 ## 19. Universität für Musik und darstellende Kunst Graz (`kug`)
 

@@ -4,7 +4,7 @@ staff, permanent staff who are sole teacher in charge of >=1 core BSc/MSc course
 ../staff_headcounts/permanent_staff.csv."""
 import csv, os, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
-FINAL = "univie unigraz uibk jku meduniwien medunigraz i-med plus tuwien tugraz aau wu boku dieangewandte unileoben kunstuni-linz vetmed akbild donau-uni mdw kug".split()
+FINAL = "univie unigraz uibk jku moz meduniwien medunigraz i-med plus tuwien tugraz aau wu boku dieangewandte unileoben kunstuni-linz vetmed akbild donau-uni mdw kug".split()
 SHORT = {'univie': 'Uni Wien', 'unigraz': 'Uni Graz', 'uibk': 'Uni Innsbruck', 'meduniwien': 'MedUni Wien',
          'medunigraz': 'MedUni Graz', 'i-med': 'MedUni Innsbruck', 'plus': 'Uni Salzburg', 'tuwien': 'TU Wien',
          'tugraz': 'TU Graz', 'unileoben': 'Montanuni Leoben', 'boku': 'BOKU Wien', 'vetmed': 'Vetmeduni Wien',
@@ -20,7 +20,7 @@ for k in FINAL:
                  int(h['n_core_permanent']), p['perm_status'].startswith('IFG')))
 data.sort(key=lambda d: -d[1])
 xmax = max(d[1] for d in data); scale = 10.0 / xmax
-rowh = 0.98; bh = 0.26
+rowh = 0.94; bh = 0.25
 def num(n): return f'{n:,}'.replace(',', '\\,')
 L = []
 for i, (name, tot, sci, core, ifg) in enumerate(data):
@@ -43,7 +43,7 @@ tex = r"""\documentclass[a4paper]{article}
 \begin{document}
 \begin{center}
 {\LARGE\bfseries Wer h\"alt die Pflichtvorlesungen?}\\[3pt]
-{\small 21 \"offentliche Universit\"aten, K\"opfe 31.\,12.\,2025 bzw. Studienjahre 2025/26--2026/27}\\[4pt]
+{\small Alle 22 \"offentlichen Universit\"aten, K\"opfe 31.\,12.\,2025 bzw. Studienjahre 2025/26--2026/27}\\[4pt]
 {\small
 \tikz\fill[barall] (0,0) rectangle (0.35,0.2); unbefristet besch\"aftigt, alle\quad
 \tikz\fill[barsci] (0,0) rectangle (0.35,0.2); davon wissenschaftlich/k\"unstlerisch\quad
@@ -57,7 +57,7 @@ tex = r"""\documentclass[a4paper]{article}
 \\end{{center}}
 \\vfill
 {{\\footnotesize\\noindent
-\\textbf{{Summe der 21 Universit\\"aten:}} {num(T)} unbefristet Besch\\"aftigte, davon {num(S)} wissenschaftlich/k\\"unstlerisch,
+\\textbf{{Summe der 22 Universit\\"aten:}} {num(T)} unbefristet Besch\\"aftigte, davon {num(S)} wissenschaftlich/k\\"unstlerisch,
 davon {num(C)} alleinige Leiter:innen mindestens einer Pflicht- oder Wahlpflicht-Lehrveranstaltung eines Bachelor- oder
 Masterstudiums ({100*C/S:.0f}\\,\\% des wissenschaftlichen, {100*C/T:.0f}\\,\\% des gesamten unbefristeten Personals).
 Rot: aus den \\"offentlichen Lehrveranstaltungsverzeichnissen (CAMPUSonline, TISS, KUSSS, eVVZ, base) der Semester 2025W, 2026S, 2026W
@@ -66,7 +66,7 @@ niemanden; Unbefristung nach Titel (Univ.-Prof., Assoz./ao. Prof., Senior Lectur
 Personen ohne sichtbaren Titel und eine Obergrenze bei befristeten Professuren nach \\S\\,99 Abs.\\,1 UG.
 Blau: IFG-Antworten der Universit\\"aten vom 21.--23.\\,12.\\,2026 (UHSBV Anlage 9), $^{{\\ast}}$~keine Antwort, gesch\\"atzt.
 Grau: blau plus gesch\\"atztes allgemeines Personal (unidata 2025 $\\times$ Unbefristet-Anteil 2019) -- niemand ver\\"offentlicht diese Zahl.
-Noch offen: Mozarteum (Uni Wien: nur 2026S und 2026W erfasst). Medizinische Universit\\"aten: nur BSc/MSc gez\\"ahlt (Diplomstudium Humanmedizin ausgenommen), Blocklehre mit vielen Lehrenden z\\"ahlt f\\"ur niemanden.}}
+Uni Wien: nur 2026S und 2026W erfasst. Medizinische Universit\\"aten: nur BSc/MSc gez\\"ahlt (Diplomstudium Humanmedizin ausgenommen), Blocklehre mit vielen Lehrenden z\\"ahlt f\\"ur niemanden.}}
 \\end{{document}}
 """
 open(os.path.join(HERE, 'chart.tex'), 'w').write(tex)
