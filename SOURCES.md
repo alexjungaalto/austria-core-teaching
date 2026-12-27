@@ -24,7 +24,7 @@ permanent-staff denominators.
 
 Four universities (Universität Wien, Universität Innsbruck, Medizinische Universität Graz, Universität Mozarteum
 Salzburg) had completed their crawls but not their final evaluation at the time of writing; their sources are listed,
-their coverage is marked **pending** (Universität Wien and Mozarteum Salzburg as of 27.12.2026).
+their coverage is marked **pending** (Mozarteum Salzburg as of 27.12.2026).
 
 ## Shared CAMPUSonline 3 patterns (used by 15 universities)
 
@@ -59,7 +59,7 @@ JavaScript challenge for scripts and were not usable anywhere.
 
 ---
 
-## 1. Universität Wien (`univie`) — **pending**
+## 1. Universität Wien (`univie`)
 
 - **System / base URL:** u:find, `https://ufind.univie.ac.at/de/` (Vorlesungsverzeichnis and Personenverzeichnis).
 - **Curricula and compulsory flag:** `vvz.html?semester=<term>` lists all Studienprogrammleitungen (SPL) with their
@@ -79,7 +79,9 @@ JavaScript challenge for scripts and were not usable anywhere.
 - **Coverage and caveats:** 2026W curricula list 639 entries incl. 184 Erweiterungscurricula (BSc 67 + 28 auslaufend,
   MSc 128 + 26, Lehramt 65 + 63, Diplom 2 + 2); 2026S and 2025W ≈ 278 BSc/MSc/Lehramt/Diplom curricula each. All curriculum
   pages for the three terms and all course pages for 2026S and 2026W were fetched; 2025W course pages were stopped at
-  ~19 % because of server slowness, so the headline for Vienna will rest on 2026S + 2026W. Final evaluation **pending**.
+  ~19 % because of server slowness, so the headline for Vienna rests on 2026S + 2026W. Final count 27.12.2026: 6 960 core
+  BSc/MSc LVs, 71 % with exactly one lecturer; N_core = 553 (compulsory-only 431), a lower bound because u:find shows academic
+  titles only (916 untitled staff members excluded).
 
 ## 2. Universität Graz (`unigraz`)
 
